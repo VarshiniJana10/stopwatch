@@ -1,0 +1,107 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background-color: hsl(0, 0%, 0%);
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+}
+
+.container {
+  width: 40%;
+  min-width: 500px;
+  background-color: #1e1e1e;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  top: 50%;
+  left: 50%;
+  padding: 20px 0;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.timer-display {
+  width: 92%;
+  background: #2b2b2b;
+  margin: 0 auto;
+  padding: 40px;
+  font-family: 'Roboto Mono', monospace;
+  font-size: 32px;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 5px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.05);
+  color: #ffffff;
+}
+
+.buttons {
+  width: 90%;
+  margin: 40px auto 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.buttons button {
+  flex: 1;
+  height: 45px;
+  border: none;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  outline: none;
+  transition: background-color 0.3s ease;
+  color: #fff;
+}
+
+button.start {
+  background-color: #28a745;
+   color: #000;
+}
+button.start:hover {
+  background-color: #218838;
+}
+
+button.pause {
+  background-color: #fd7e14;
+   color: #000;
+}
+button.pause:hover {
+  background-color: #e36c0a;
+}
+
+button.reset {
+  background-color: #ffc107;
+  color: #000;
+}
+button.reset:hover {
+  background-color: #e0ad06;
+}
+
+button.lap {
+  background-color: #17a2b8;
+   color: #000;
+}
+button.lap:hover {
+  background-color: #138496;
+}
+
+.laps {
+  margin-top: 30px;
+  max-height: 200px;
+  overflow-y: auto;
+  padding: 0 40px;
+  list-style: decimal;
+  color: #ccc;
+  font-size: 14px;
+}
+
+.laps li {
+  padding: 8px 0;
+  border-bottom: 1px solid #333;
+}
